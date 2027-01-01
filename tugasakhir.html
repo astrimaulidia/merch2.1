@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BTS Merch Shop 💜</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">BTS<span>♡</span>MERCH</h1>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="cart-btn" onclick="showCart()">
+                🛍️ Cart (<span id="cart-count">0</span>)
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="subtitle">WELCOME, ARMY! 💜</p>
+            <h2>Your Favorite BTS<br>Merchandise Store</h2>
+            <p>
+                Discover your favorite BTS merchandise
+                and bring a little purple magic into your life.
+            </p>
+
+            <a href="#shop" class="shop-btn">Shop Now ♡</a>
+        </div>
+    </section>
+
+    <!-- Shop Section -->
+    <section class="shop" id="shop">
+        <h2>Our Collection 💜</h2>
+        <p class="section-desc">Find your favorite BTS merch here!</p>
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search your favorite merch..."
+            oninput="searchProduct()"
+        >
+
+        <div class="product-container" id="product-list">
+
+            <div class="product-card" data-name="army bomb">
+                <div class="product-image">c:\Users\mauli\Downloads\lightstick.jpg</div>
+                <h3>ARMY Bomb</h3>
+                <p class="price">Rp 998.000</p>
+                <button onclick="addToCart('ARMY Bomb', 998000)">
+                    Add to Cart ♡
+                </button>
+            </div>
+
+            <div class="product-card" data-name="bts album ver living legend">
+                <div class="product-image">c:\Users\mauli\Downloads\arirang living legend.jpg</div>
+                <h3>BTS Album</h3>
+                <p class="price">Rp 850.000</p>
+                <button onclick="addToCart('BTS Album', 850000)">
+                    Add to Cart ♡
+                </button>
+            </div>
+
+            <div class="product-card" data-name="bts hoodie Zip-Up">
+                <div class="product-image">c:\Users\mauli\Downloads\hoodie zip-up.jpg</div>
+                <h3>BTS Hoodie Zip-Up</h3>
+                <p class="price">Rp 1.870.000</p>
+                <button onclick="addToCart('BTS Purple Hoodie', 1.870.000)">
+                    Add to Cart ♡
+                </button>
+            </div>
+
+            <div class="product-card" data-name="Srunchie">
+                <div class="product-image">c:\Users\mauli\Downloads\srunchie.jpg</div>
+                <h3>BTS Srunchie</h3>
+                <p class="price">Rp 585.000</p>
+                <button onclick="addToCart('BTS Photocard', 585000)">
+                    Add to Cart ♡
+                </button>
+            </div>
+
+            < class="product-card" data-name="bts fabrig bag">
+                <div class="product-image">c:\Users\mauli\Downloads\frabig bag.jpg</div>
+                <h3>BTS Fabrig Bag</h3>
+                <p class="price">Rp 1.980.000</p>
+                <button onclick="addToCart('BTS Tote Bag', 1. 980.000)">
+                    Add to Cart ♡
+                </button>
+            </div>
+
+            <div class="product-card" data-name="plush keyring">
+                <div class="product-image">c:\Users\mauli\Downloads\plush keyring.jpg</div>
+                <h3>BTS plush keyring</h3>
+                <p class="price">Rp 875.000</p>
+                <button onclick="addToCart('BTS plush keyring', 875000)">
+                    Add to Cart ♡
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2>About BTS Merch 💜</h2>
+        <p>
+            BTS Merch Shop is a cute and aesthetic merchandise store
+            made for ARMY. Find your favorite albums, photocards,
+            hoodies, and other BTS-inspired collections.
+            Let's spread love and purple vibes together!
+        </p>
+        <h3>💜 Borahae, ARMY! 💜</h3>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2>Contact Us ♡</h2>
+        <p>Have a question? We'd love to hear from you!</p>
+        <p>Email: btsmerch@gmail.com</p>
+        <p>Instagram: @btsmerch.shop</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 BTS Merch Shop | Made with 💜 for ARMY</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
